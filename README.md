@@ -175,10 +175,11 @@ Set Your API Key
 2.	Set it as an environment variable before you start Jupyter, because the notebook kernel reads its environment when it launches.
 
 
-# macOS and Linux
+**macOS and Linux**
 
 export ANTHROPIC_API_KEY="your-api-key" 
-# Windows PowerShell (current session)
+
+**Windows PowerShell (current session)**
 $env:ANTHROPIC_API_KEY = "your-api-key"
 
 3. Set LIVE = True in the configuration cell and run the notebook from the top.
